@@ -912,6 +912,8 @@ def main() -> None:
 
     # Print summary
     from collections import Counter
+import utils.transport
+import utils.session
     cats = Counter(q["category"] for q in queries)
     print(f"Generated {len(queries)} queries to {output_path}")
     print("Category breakdown:")
